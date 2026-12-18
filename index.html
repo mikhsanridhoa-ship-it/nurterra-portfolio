@@ -36,12 +36,13 @@
         </div>
       </button>
 
-      <nav class="hidden md:flex items-center gap-7" aria-label="Navigasi utama">
-        <button type="button" data-view="home" data-i18n="nav_home" class="nav-btn text-[13px] font-medium py-1 transition-colors">Beranda</button>
-        <button type="button" data-scroll="about-section" data-i18n="nav_about" class="scroll-btn text-[13px] font-medium text-neutral-500 hover:text-neutral-950 py-1 transition-colors">Tentang</button>
-        <button type="button" data-view="industri" data-i18n="nav_ind" class="nav-btn text-[13px] font-medium py-1 transition-colors">Sektor Industri</button>
-        <button type="button" data-view="pendidikan" data-i18n="nav_edu" class="nav-btn text-[13px] font-medium py-1 transition-colors">Sektor Pendidikan</button>
-        <button type="button" data-scroll="team-section" data-i18n="nav_team" class="scroll-btn text-[13px] font-medium text-neutral-500 hover:text-neutral-950 py-1 transition-colors">Tim</button>
+      <nav class="hidden md:flex items-center gap-5 lg:gap-7" aria-label="Navigasi utama">
+        <button type="button" data-scroll="view-home" data-i18n="nav_home" class="nav-btn active text-[13px] font-medium py-1 transition-colors">Beranda</button>
+        <button type="button" data-scroll="about-section" data-i18n="nav_about" class="nav-btn text-[13px] font-medium py-1 transition-colors">Tentang</button>
+        <button type="button" data-scroll="industri-section" data-i18n="nav_ind" class="nav-btn text-[13px] font-medium py-1 transition-colors">Sektor Industri</button>
+        <button type="button" data-scroll="pendidikan-section" data-i18n="nav_edu" class="nav-btn text-[13px] font-medium py-1 transition-colors">Sektor Pendidikan</button>
+        <button type="button" data-scroll="team-section" data-i18n="nav_team" class="nav-btn text-[13px] font-medium py-1 transition-colors">Tim</button>
+        <button type="button" data-scroll="contact-section" data-i18n="nav_contact" class="nav-btn text-[13px] font-medium py-1 transition-colors">Contact Us</button>
       </nav>
 
       <div class="flex items-center gap-3">
@@ -53,7 +54,7 @@
   <main class="flex-1 max-w-6xl w-full mx-auto px-5 sm:px-8">
 
     <!-- ==================== VIEW 1: BERANDA ==================== -->
-    <section id="view-home" class="view-section">
+    <section id="view-home" class="view-section scroll-mt-20">
 
       <!-- SWISS EDITORIAL HERO -->
       <div class="pt-12 sm:pt-20 pb-12 sm:pb-16">
@@ -71,13 +72,13 @@
               Dokumentasi lengkap mata kuliah UI/UX Desain oleh tim <strong class="text-neutral-950 font-semibold">NURTERRA</strong> sesuai panduan struktur riset, solusi, pengujian, dan dampak masa depan pada dua sektor proyek.
             </p>
             <div class="flex flex-wrap gap-3">
-              <button type="button" data-view="industri" class="view-jump min-h-[44px] px-5 py-2.5 rounded-md bg-neutral-950 hover:bg-neutral-800 text-white text-xs font-semibold tracking-wide flex items-center gap-2 transition-colors">
-                <span data-i18n="cta_ind">Laporan Sektor Industri</span>
-                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              <button type="button" data-scroll="industri-section" class="min-h-[44px] px-5 py-2.5 rounded-md bg-neutral-950 hover:bg-neutral-800 text-white text-xs font-semibold tracking-wide flex items-center gap-2 transition-colors">
+                <span data-i18n="cta_ind">Sektor Industri</span>
+                <i data-lucide="arrow-down" class="w-3.5 h-3.5"></i>
               </button>
-              <button type="button" data-view="pendidikan" class="view-jump min-h-[44px] px-5 py-2.5 rounded-md bg-white hover:bg-neutral-50 border border-neutral-300 hover:border-neutral-950 text-neutral-950 text-xs font-semibold tracking-wide flex items-center gap-2 transition-colors">
-                <span data-i18n="cta_edu">Laporan Sektor Pendidikan</span>
-                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              <button type="button" data-scroll="pendidikan-section" class="min-h-[44px] px-5 py-2.5 rounded-md bg-white hover:bg-neutral-50 border border-neutral-300 hover:border-neutral-950 text-neutral-950 text-xs font-semibold tracking-wide flex items-center gap-2 transition-colors">
+                <span data-i18n="cta_edu">Sektor Pendidikan</span>
+                <i data-lucide="arrow-down" class="w-3.5 h-3.5"></i>
               </button>
             </div>
           </div>
@@ -154,7 +155,7 @@
         </div>
 
         <!-- CASE STUDY 01 -->
-        <article class="py-10 border-t border-neutral-200 grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        <article id="industri-section" class="py-10 border-t border-neutral-200 grid lg:grid-cols-12 gap-8 lg:gap-12 items-start scroll-mt-24">
           <div class="lg:col-span-7 space-y-4">
             <div class="flex items-center gap-3 text-xs text-neutral-500">
               <span class="font-bold text-neutral-950">01</span>
@@ -173,13 +174,17 @@
             </p>
 
             <div class="flex flex-wrap items-center gap-3 pt-2">
-              <button type="button" data-view="industri" class="view-jump min-h-[42px] px-4 py-2 rounded-md bg-neutral-950 hover:bg-neutral-800 text-white text-xs font-semibold flex items-center gap-2 transition-colors">
+              <button type="button" data-report="industri" class="report-jump min-h-[42px] px-4 py-2 rounded-md bg-neutral-950 hover:bg-neutral-800 text-white text-xs font-semibold flex items-center gap-2 transition-colors">
                 <span data-i18n="btn_read_report">Baca Laporan Lengkap</span>
                 <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
               </button>
               <a href="https://soilwise-pi.vercel.app" target="_blank" rel="noopener noreferrer" class="min-h-[42px] px-4 py-2 rounded-md border border-neutral-300 hover:border-neutral-950 text-neutral-950 text-xs font-semibold flex items-center gap-1.5 transition-colors">
                 <span data-i18n="btn_try_web">Buka Web SoilWise</span>
                 <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+              <a href="https://www.figma.com/design/EeJYKg0Wcjo2FQhvdtzElF/ESAIC?node-id=367-2&amp;t=G2s8YK3tu9buQJJA-1" target="_blank" rel="noopener noreferrer" class="min-h-[42px] px-4 py-2 rounded-md border border-neutral-300 hover:border-neutral-950 text-neutral-950 text-xs font-semibold flex items-center gap-1.5 transition-colors">
+                <span data-i18n="btn_open_figma">Buka Figma</span>
+                <i data-lucide="figma" class="w-3.5 h-3.5"></i>
               </a>
             </div>
 
@@ -218,7 +223,7 @@
         </article>
 
         <!-- CASE STUDY 02 -->
-        <article class="py-10 border-t border-neutral-200 grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        <article id="pendidikan-section" class="py-10 border-t border-neutral-200 grid lg:grid-cols-12 gap-8 lg:gap-12 items-start scroll-mt-24">
           <div class="lg:col-span-7 space-y-4">
             <div class="flex items-center gap-3 text-xs text-neutral-500">
               <span class="font-bold text-neutral-950">02</span>
@@ -237,10 +242,14 @@
             </p>
 
             <div class="flex flex-wrap items-center gap-3 pt-2">
-              <button type="button" data-view="pendidikan" class="view-jump min-h-[42px] px-4 py-2 rounded-md bg-neutral-950 hover:bg-neutral-800 text-white text-xs font-semibold flex items-center gap-2 transition-colors">
+              <button type="button" data-report="pendidikan" class="report-jump min-h-[42px] px-4 py-2 rounded-md bg-neutral-950 hover:bg-neutral-800 text-white text-xs font-semibold flex items-center gap-2 transition-colors">
                 <span data-i18n="btn_read_report">Baca Laporan Lengkap</span>
                 <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
               </button>
+              <a href="https://www.figma.com/design/EeJYKg0Wcjo2FQhvdtzElF/ESAIC?node-id=332-2050&amp;t=JwAjPVhQSsyUE2C6-1" target="_blank" rel="noopener noreferrer" class="min-h-[42px] px-4 py-2 rounded-md border border-neutral-300 hover:border-neutral-950 text-neutral-950 text-xs font-semibold flex items-center gap-1.5 transition-colors">
+                <span data-i18n="btn_open_figma">Buka Figma</span>
+                <i data-lucide="figma" class="w-3.5 h-3.5"></i>
+              </a>
               <button type="button" data-view="pendidikan" data-anchor="edu-f2" class="jump-chap min-h-[42px] px-4 py-2 rounded-md border border-neutral-300 hover:border-neutral-950 text-neutral-950 text-xs font-semibold flex items-center gap-1.5 transition-colors">
                 <span data-i18n="btn_view_flow">Sitemap &amp; User Flow</span>
                 <i data-lucide="git-branch" class="w-3.5 h-3.5"></i>
@@ -350,7 +359,7 @@
     </section>
 
     
-    <section id="view-industri" class="view-section hidden space-y-14 py-6">
+    <section id="view-industri" class="view-section hidden space-y-14 py-8">
 
       <!-- REPORT HEADER -->
       <div class="border-b border-neutral-950 pb-8 space-y-5">
@@ -1561,7 +1570,7 @@
     </section>
 
     
-    <section id="view-pendidikan" class="view-section hidden space-y-14 py-6">
+    <section id="view-pendidikan" class="view-section hidden space-y-14 py-8">
 
       <!-- REPORT HEADER -->
       <div class="border-b border-neutral-950 pb-8 space-y-5">
@@ -2901,64 +2910,80 @@
 
   </main>
 
-  <!-- ==================== GLOBAL BOTTOM EVALUATION SECTION ==================== -->
+  <!-- ==================== GLOBAL BOTTOM CONTACT US SECTION ==================== -->
   <section id="contact-section" class="border-t-2 border-neutral-950 bg-neutral-50 scroll-mt-20">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-14 grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-5 space-y-3">
-        <div class="text-xs font-medium tracking-[0.1em] uppercase text-neutral-500" data-i18n="sec_eval_eye">Evaluasi Akademik</div>
-        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-neutral-950" data-i18n="sec_eval_title">Catatan Penilaian Dosen &amp; Penguji</h2>
-        <p data-i18n="sec_eval_desc" class="text-sm text-neutral-600 leading-relaxed">
-          Ruang khusus di bagian bawah untuk catatan evaluasi dari Ibu Shofiyah Al Idrus, S.Pd., M.Pd., dosen penguji, maupun rekan mahasiswa setelah meninjau laporan dan prototipe kami.
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-14 sm:py-16 grid lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-5 space-y-4">
+        <div class="text-xs font-medium tracking-[0.1em] uppercase text-neutral-500" data-i18n="sec_contact_eye">Hubungi Kami</div>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-neutral-950" data-i18n="sec_contact_title">Contact Us</h2>
+        <p data-i18n="sec_contact_desc" class="text-sm text-neutral-600 leading-relaxed">
+          Punya pertanyaan, masukan, atau ingin berdiskusi lebih lanjut mengenai proyek riset dan perancangan UI/UX tim NURTERRA? Kirimkan pesan Anda melalui formulir di samping.
         </p>
-        <div id="savedFeedbackBox" class="hidden pt-4 space-y-2">
-          <div class="text-xs font-semibold text-neutral-950">Catatan Tersimpan di Sesi Ini</div>
-          <div id="savedFeedbackList" class="space-y-2 text-xs"></div>
+
+        <div class="pt-2 space-y-3">
+          <div class="p-4 rounded-lg bg-white border border-neutral-200 space-y-1.5 text-xs text-neutral-600 leading-relaxed">
+            <div class="font-bold text-neutral-950">NURTERRA &middot; Kelompok 3</div>
+            <div>S1 Pendidikan Teknik Informatika</div>
+            <div>Universitas Negeri Malang</div>
+          </div>
         </div>
       </div>
 
-      <form id="evalForm" class="lg:col-span-7 bg-white border border-neutral-200 rounded-lg p-6 sm:p-7 space-y-4">
+      <form id="contactForm" class="lg:col-span-7 bg-white border border-neutral-200 rounded-lg p-6 sm:p-7 space-y-4">
         <div class="grid sm:grid-cols-2 gap-4">
           <div>
-            <label for="evalName" class="block text-xs font-semibold text-neutral-700 mb-1.5">Nama Lengkap</label>
-            <input id="evalName" type="text" required placeholder="Nama dosen / penilai" class="w-full min-h-[42px] px-3 py-2 rounded-md border border-neutral-300 text-sm focus:outline-none focus:border-neutral-950" />
+            <label for="contactName" class="block text-xs font-semibold text-neutral-700 mb-1.5" data-i18n="contact_name_lbl">Nama Lengkap</label>
+            <input id="contactName" name="name" type="text" required placeholder="Masukkan nama Anda" class="w-full min-h-[42px] px-3 py-2 rounded-md border border-neutral-300 text-sm focus:outline-none focus:border-neutral-950" />
           </div>
           <div>
-            <label for="evalProject" class="block text-xs font-semibold text-neutral-700 mb-1.5">Proyek yang Dinilai</label>
-            <select id="evalProject" class="w-full min-h-[42px] px-3 py-2 rounded-md border border-neutral-300 bg-white text-sm focus:outline-none focus:border-neutral-950">
-              <option value="Keduanya">Kedua Proyek (Industri &amp; Pendidikan)</option>
-              <option value="SoilWise">Sektor Industri: SoilWise</option>
-              <option value="InfoMIPA">Sektor Pendidikan: InfoMIPA</option>
-            </select>
+            <label for="contactEmail" class="block text-xs font-semibold text-neutral-700 mb-1.5" data-i18n="contact_email_lbl">Email Anda</label>
+            <input id="contactEmail" name="email" type="email" required placeholder="nama@email.com" class="w-full min-h-[42px] px-3 py-2 rounded-md border border-neutral-300 text-sm focus:outline-none focus:border-neutral-950" />
           </div>
         </div>
         <div>
-          <label for="evalNote" class="block text-xs font-semibold text-neutral-700 mb-1.5">Catatan Evaluasi / Masukan</label>
-          <textarea id="evalNote" rows="3" required placeholder="Tuliskan catatan perbaikan UI/UX, pengujian, atau kelengkapan laporan..." class="w-full px-3 py-2.5 rounded-md border border-neutral-300 text-sm focus:outline-none focus:border-neutral-950"></textarea>
+          <label for="contactSubject" class="block text-xs font-semibold text-neutral-700 mb-1.5" data-i18n="contact_subject_lbl">Subjek</label>
+          <input id="contactSubject" name="subject" type="text" required placeholder="Contoh: Diskusi Proyek SoilWise / InfoMIPA" class="w-full min-h-[42px] px-3 py-2 rounded-md border border-neutral-300 text-sm focus:outline-none focus:border-neutral-950" />
+        </div>
+        <div>
+          <label for="contactMessage" class="block text-xs font-semibold text-neutral-700 mb-1.5" data-i18n="contact_msg_lbl">Pesan</label>
+          <textarea id="contactMessage" name="message" rows="4" required placeholder="Tuliskan pesan, pertanyaan, atau masukan Anda di sini..." class="w-full px-3 py-2.5 rounded-md border border-neutral-300 text-sm focus:outline-none focus:border-neutral-950"></textarea>
         </div>
         <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
-          <span class="text-[11px] text-neutral-500">Tersimpan langsung di sesi browser untuk dokumentasi revisi.</span>
-          <button type="submit" class="min-h-[42px] px-5 py-2 rounded-md bg-neutral-950 hover:bg-neutral-800 text-white text-xs font-semibold transition-colors">
-            Simpan Catatan
+          <span class="text-[11px] text-neutral-500" data-i18n="contact_hint">Pesan akan langsung diteruskan ke aplikasi email Anda.</span>
+          <button type="submit" class="min-h-[42px] px-5 py-2 rounded-md bg-neutral-950 hover:bg-neutral-800 text-white text-xs font-semibold transition-colors inline-flex items-center gap-2">
+            <i data-lucide="send" class="w-3.5 h-3.5"></i>
+            <span data-i18n="contact_submit">Kirim Pesan</span>
           </button>
+        </div>
+        <div id="contactStatus" class="hidden p-3.5 rounded-md bg-neutral-50 border border-neutral-200 text-xs text-neutral-700 space-y-1.5">
+          <div class="font-semibold text-neutral-950" data-i18n="contact_ready_title">Mengarahkan ke aplikasi email Anda...</div>
+          <p data-i18n="contact_ready_desc">Jika aplikasi email tidak terbuka otomatis, klik tombol di bawah ini untuk membuka draf pesan Anda:</p>
+          <a id="contactMailtoFallback" href="#" class="inline-flex items-center gap-1.5 font-semibold text-neutral-950 underline hover:text-neutral-700">
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            <span data-i18n="contact_fallback_btn">Buka Aplikasi Email</span>
+          </a>
         </div>
       </form>
     </div>
   </section>
 
   <!-- MOBILE BOTTOM NAVIGATION -->
-  <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur border-t border-neutral-200 px-2 py-2" aria-label="Navigasi bawah mobile">
-    <div class="grid grid-cols-4 gap-1">
-      <button type="button" data-view="home" class="bnav-btn flex flex-col items-center justify-center py-0.5 text-[10px] font-medium text-neutral-500">
+  <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur border-t border-neutral-200 px-1.5 py-2" aria-label="Navigasi bawah mobile">
+    <div class="grid grid-cols-5 gap-1">
+      <button type="button" data-scroll="view-home" class="bnav-btn active flex flex-col items-center justify-center py-0.5 text-[10px] font-medium text-neutral-500">
         <i data-lucide="home" class="w-4 h-4"></i><span class="mt-1">Beranda</span>
       </button>
-      <button type="button" data-view="industri" class="bnav-btn flex flex-col items-center justify-center py-0.5 text-[10px] font-medium text-neutral-500">
+      <button type="button" data-scroll="industri-section" class="bnav-btn flex flex-col items-center justify-center py-0.5 text-[10px] font-medium text-neutral-500">
         <i data-lucide="sprout" class="w-4 h-4"></i><span class="mt-1">Industri</span>
       </button>
-      <button type="button" data-view="pendidikan" class="bnav-btn flex flex-col items-center justify-center py-0.5 text-[10px] font-medium text-neutral-500">
+      <button type="button" data-scroll="pendidikan-section" class="bnav-btn flex flex-col items-center justify-center py-0.5 text-[10px] font-medium text-neutral-500">
         <i data-lucide="graduation-cap" class="w-4 h-4"></i><span class="mt-1">Pendidikan</span>
       </button>
-      <button type="button" data-scroll="team-section" class="scroll-btn bnav-btn flex flex-col items-center justify-center py-0.5 text-[10px] font-medium text-neutral-500">
+      <button type="button" data-scroll="team-section" class="bnav-btn flex flex-col items-center justify-center py-0.5 text-[10px] font-medium text-neutral-500">
         <i data-lucide="users" class="w-4 h-4"></i><span class="mt-1">Tim</span>
+      </button>
+      <button type="button" data-scroll="contact-section" class="bnav-btn flex flex-col items-center justify-center py-0.5 text-[10px] font-medium text-neutral-500">
+        <i data-lucide="mail" class="w-4 h-4"></i><span class="mt-1">Contact</span>
       </button>
     </div>
   </nav>
@@ -2998,14 +3023,16 @@
   <script>
   (function () {
     'use strict';
+    const CONTACT_EMAIL = ['indiangelyy', 'gmail.com'].join('@');
+
     const I18N = {
       id: {
         brand_sub: 'Kelompok 3 / UI-UX PTI UM',
-        nav_home: 'Beranda', nav_about: 'Tentang', nav_ind: 'Sektor Industri', nav_edu: 'Sektor Pendidikan', nav_team: 'Tim',
+        nav_home: 'Beranda', nav_about: 'Tentang', nav_ind: 'Sektor Industri', nav_edu: 'Sektor Pendidikan', nav_team: 'Tim', nav_contact: 'Contact Us',
         hero_eyebrow: 'Universitas Negeri Malang / S1 Pendidikan Teknik Informatika',
         hero_title: 'Portofolio Riset & Perancangan Produk <span class="font-serif-ed italic font-normal whitespace-nowrap">Kelompok 3.</span>',
         hero_desc: 'Dokumentasi lengkap mata kuliah UI/UX Desain oleh tim <strong class="text-neutral-950 font-semibold">NURTERRA</strong> sesuai panduan struktur riset, solusi, pengujian, dan dampak masa depan pada dua sektor proyek.',
-        cta_ind: 'Laporan Sektor Industri', cta_edu: 'Laporan Sektor Pendidikan',
+        cta_ind: 'Sektor Industri', cta_edu: 'Sektor Pendidikan',
         lbl_course: 'Mata Kuliah', lbl_lecturer: 'Dosen Pengampu',
         about_eye: 'Profil Tim / Kelompok 3', about_title: 'Tentang NURTERRA',
         about_etym: '"Nur" berarti cahaya dan kejelasan, sedangkan "Terra" berarti bumi dan ruang nyata tempat pengguna beraktivitas.',
@@ -3019,18 +3046,25 @@
         ind_summary: 'Aplikasi skrining awal kesehatan tanah berbasis web mobile untuk petani padi di Desa Nglarangan, Kec. Kanor, Kab. Bojonegoro. Mengubah pengamatan fisik tanah dan riwayat pupuk menjadi skor 0–100, kalkulator karung kompos (@25 kg), checklist bertahap, dan ringkasan WhatsApp ke penyuluh BPP.',
         edu_badge: 'Sektor Pendidikan Tinggi', edu_status: '5 Wawancara Primer FMIPA UM',
         edu_summary: 'Portal informasi akademik resmi FMIPA Universitas Negeri Malang yang dirancang untuk memusatkan penyebaran informasi dan mempermudah komunikasi antara mahasiswa dengan program studi. InfoMIPA menyediakan pengumuman akademik terverifikasi yang dapat disesuaikan berdasarkan program studi dan angkatan, dilengkapi detail informasi, tenggat waktu, lampiran, serta tautan resmi. Platform ini juga menghadirkan FAQ terindeks dengan fitur pencarian untuk membantu mahasiswa menemukan jawaban atas pertanyaan umum, serta kanal Tanya Prodi untuk menyampaikan pertanyaan secara langsung dan memantau status jawabannya. Dilengkapi notifikasi pengumuman dan pengingat tenggat, riwayat pertanyaan mahasiswa, serta dashboard admin untuk mengelola pengumuman, FAQ, dan antrean pertanyaan.',
-        btn_read_report: 'Baca Laporan Lengkap', btn_try_web: 'Buka Web SoilWise', btn_view_flow: 'Sitemap & User Flow',
+        btn_read_report: 'Baca Laporan Lengkap', btn_try_web: 'Buka Web SoilWise', btn_open_figma: 'Buka Figma', btn_view_flow: 'Sitemap & User Flow',
         sec_team_eye: 'Tim Peneliti & Perancang NURTERRA', sec_team_title: 'Anggota Kelompok 3',
-        sec_eval_eye: 'Evaluasi Akademik', sec_eval_title: 'Catatan Penilaian Dosen & Penguji',
-        sec_eval_desc: 'Ruang khusus di bagian bawah untuk catatan evaluasi dari Ibu Shofiyah Al Idrus, S.Pd., M.Pd., dosen penguji, maupun rekan mahasiswa setelah meninjau laporan dan prototipe kami.'
+        sec_contact_eye: 'Hubungi Kami', sec_contact_title: 'Contact Us',
+        sec_contact_desc: 'Punya pertanyaan, masukan, atau ingin berdiskusi lebih lanjut mengenai proyek riset dan perancangan UI/UX tim NURTERRA? Kirimkan pesan Anda melalui formulir di samping.',
+        contact_name_lbl: 'Nama Lengkap', contact_email_lbl: 'Email Anda',
+        contact_subject_lbl: 'Subjek', contact_msg_lbl: 'Pesan',
+        contact_hint: 'Pesan akan langsung diteruskan ke aplikasi email Anda.',
+        contact_submit: 'Kirim Pesan',
+        contact_ready_title: 'Mengarahkan ke aplikasi email Anda...',
+        contact_ready_desc: 'Jika aplikasi email tidak terbuka otomatis, klik tombol di bawah ini untuk membuka draf pesan Anda:',
+        contact_fallback_btn: 'Buka Aplikasi Email'
       },
       en: {
         brand_sub: 'Group 3 / UI-UX PTI UM',
-        nav_home: 'Home', nav_about: 'About', nav_ind: 'Industry Sector', nav_edu: 'Education Sector', nav_team: 'Team',
+        nav_home: 'Home', nav_about: 'About', nav_ind: 'Industry Sector', nav_edu: 'Education Sector', nav_team: 'Team', nav_contact: 'Contact Us',
         hero_eyebrow: 'Universitas Negeri Malang / B.Ed. Informatics Engineering Education',
         hero_title: 'User Research & Product Design Portfolio <span class="font-serif-ed italic font-normal whitespace-nowrap">Group 3.</span>',
         hero_desc: 'Complete UI/UX Design coursework archive by <strong class="text-neutral-950 font-semibold">NURTERRA</strong> following the official structure from Research, Solution, Testing & Iteration, to Future Impact across two sectors.',
-        cta_ind: 'Industry Sector Report', cta_edu: 'Education Sector Report',
+        cta_ind: 'Industry Sector', cta_edu: 'Education Sector',
         lbl_course: 'Course', lbl_lecturer: 'Lecturer',
         about_eye: 'Team Profile / Group 3', about_title: 'About NURTERRA',
         about_etym: '"Nur" stands for light and clarity, while "Terra" represents the earth and the real environments where users work.',
@@ -3044,41 +3078,135 @@
         ind_summary: 'Mobile-first early soil health screening app for paddy farmers in Nglarangan Village, Kanor District, Bojonegoro. Turns physical soil observations and fertilizer history into a 0–100 score, 25 kg compost sack calculator, phased checklist, and WhatsApp summary for BPP officers.',
         edu_badge: 'Higher Education Sector', edu_status: '5 FMIPA UM Primary Interviews',
         edu_summary: 'Official academic information portal for FMIPA Universitas Negeri Malang designed to centralize information distribution and simplify communication between students and study programs. InfoMIPA provides verified academic announcements customizable by study program and cohort, complete with details, deadlines, attachments, and official links. It also features a searchable indexed FAQ, a direct Tanya Prodi channel with answer status tracking, announcement and deadline reminders, student inquiry history, and an admin dashboard to manage announcements, FAQs, and question queues.',
-        btn_read_report: 'Read Full Report', btn_try_web: 'Open SoilWise Web', btn_view_flow: 'Sitemap & User Flow',
+        btn_read_report: 'Read Full Report', btn_try_web: 'Open SoilWise Web', btn_open_figma: 'Open Figma', btn_view_flow: 'Sitemap & User Flow',
         sec_team_eye: 'NURTERRA Research & Design Team', sec_team_title: 'Group 3 Members',
-        sec_eval_eye: 'Academic Review', sec_eval_title: 'Lecturer & Examiner Evaluation Notes',
-        sec_eval_desc: 'Dedicated bottom section for evaluation notes from Ibu Shofiyah Al Idrus, S.Pd., M.Pd., examiners, or peers after reviewing our reports and prototypes.'
+        sec_contact_eye: 'Get in Touch', sec_contact_title: 'Contact Us',
+        sec_contact_desc: 'Have questions, feedback, or want to collaborate on NURTERRA UI/UX research and product design? Send us a message using the form.',
+        contact_name_lbl: 'Full Name', contact_email_lbl: 'Your Email',
+        contact_subject_lbl: 'Subject', contact_msg_lbl: 'Message',
+        contact_hint: 'Your message will open directly in your email client.',
+        contact_submit: 'Send Message',
+        contact_ready_title: 'Redirecting to your email client...',
+        contact_ready_desc: 'If your email app did not open automatically, click below to open your email draft:',
+        contact_fallback_btn: 'Open Email App'
       }
     };
 
-    const state = { view: 'home', lang: 'id', notes: [] };
+    const state = { lang: 'id', view: 'home', activeSection: 'view-home' };
+    const NAV_SECTIONS = ['view-home', 'about-section', 'industri-section', 'pendidikan-section', 'team-section', 'contact-section'];
 
     function showToast(msg) {
       const el = document.getElementById('toast');
+      if (!el) return;
       el.textContent = msg;
       el.classList.remove('hidden');
       clearTimeout(showToast._t);
-      showToast._t = setTimeout(() => el.classList.add('hidden'), 2600);
+      showToast._t = setTimeout(() => el.classList.add('hidden'), 2800);
     }
 
-    function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+    function setActiveNav(sectionId) {
+      state.activeSection = sectionId;
+      document.querySelectorAll('.nav-btn').forEach((b) => {
+        b.classList.toggle('active', b.dataset.scroll === sectionId);
+      });
+      const mobileTarget = sectionId === 'about-section' ? 'view-home' : sectionId;
+      document.querySelectorAll('.bnav-btn').forEach((b) => {
+        b.classList.toggle('active', b.dataset.scroll === mobileTarget);
+      });
+    }
 
-    function setView(viewName, anchorId) {
-      state.view = viewName;
+    function showHomeAndScroll(sectionId, updateHash) {
+      state.view = 'home';
       document.querySelectorAll('.view-section').forEach((el) => el.classList.add('hidden'));
-      const target = document.getElementById('view-' + viewName);
+      const homeEl = document.getElementById('view-home');
+      if (homeEl) homeEl.classList.remove('hidden');
+
+      if (updateHash !== false) {
+        try {
+          const nextHash = sectionId && sectionId !== 'view-home' ? '#' + sectionId : '#';
+          if (window.location.hash !== nextHash) {
+            history.replaceState(null, '', nextHash);
+          }
+        } catch (err) {}
+      }
+
+      if (!sectionId || sectionId === 'view-home') {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        setActiveNav('view-home');
+      } else {
+        setTimeout(() => {
+          const target = document.getElementById(sectionId);
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          setActiveNav(sectionId);
+        }, 40);
+      }
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function openReport(reportName, anchorId, pushRoute) {
+      if (reportName !== 'industri' && reportName !== 'pendidikan') return;
+      state.view = reportName;
+      document.querySelectorAll('.view-section').forEach((el) => el.classList.add('hidden'));
+      const target = document.getElementById('view-' + reportName);
       if (target) target.classList.remove('hidden');
-      document.querySelectorAll('.nav-btn').forEach((b) => b.classList.toggle('active', b.dataset.view === viewName));
-      document.querySelectorAll('.bnav-btn').forEach((b) => b.classList.toggle('active', b.dataset.view === viewName));
+
+      setActiveNav(reportName === 'industri' ? 'industri-section' : 'pendidikan-section');
+
+      if (pushRoute !== false) {
+        try {
+          const routeHash = '#/laporan/' + reportName + (anchorId ? '/' + anchorId : '');
+          if (window.location.hash !== routeHash) {
+            history.pushState(null, '', routeHash);
+          }
+        } catch (err) {}
+      }
+
       if (anchorId) {
         setTimeout(() => {
           const el = document.getElementById(anchorId);
-          if (el) el.scrollIntoView({ behavior: 'smooth' });
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }, 60);
       } else {
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
       if (window.lucide) lucide.createIcons();
+    }
+
+    function syncFromHash() {
+      const h = (window.location.hash || '').replace(/^#/, '');
+      if (h.startsWith('/laporan/industri')) {
+        const parts = h.split('/');
+        openReport('industri', parts[3] || null, false);
+      } else if (h.startsWith('/laporan/pendidikan')) {
+        const parts = h.split('/');
+        openReport('pendidikan', parts[3] || null, false);
+      } else if (h && NAV_SECTIONS.includes(h)) {
+        showHomeAndScroll(h, false);
+      } else {
+        showHomeAndScroll('view-home', false);
+      }
+    }
+
+    function updateScrollSpy() {
+      if (state.view !== 'home') return;
+      const scrollPos = window.scrollY + 150;
+      const nearBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 48;
+      if (nearBottom) {
+        setActiveNav('contact-section');
+        return;
+      }
+      let current = 'view-home';
+      for (const id of NAV_SECTIONS) {
+        const el = document.getElementById(id);
+        if (!el) continue;
+        const top = el.getBoundingClientRect().top + window.scrollY;
+        if (scrollPos >= top) {
+          current = id;
+        }
+      }
+      if (current !== state.activeSection) {
+        setActiveNav(current);
+      }
     }
 
     function applyLang() {
@@ -3094,39 +3222,98 @@
     }
 
     function init() {
-      document.getElementById('brandBtn').addEventListener('click', () => setView('home'));
-      document.querySelectorAll('.nav-btn, .view-jump, .bnav-btn[data-view]').forEach((btn) => {
-        btn.addEventListener('click', () => setView(btn.dataset.view));
+      const brandBtn = document.getElementById('brandBtn');
+      if (brandBtn) brandBtn.addEventListener('click', () => showHomeAndScroll('view-home'));
+
+      document.querySelectorAll('[data-scroll]').forEach((btn) => {
+        btn.addEventListener('click', () => showHomeAndScroll(btn.dataset.scroll));
       });
+
+      document.querySelectorAll('.report-jump').forEach((btn) => {
+        btn.addEventListener('click', () => openReport(btn.dataset.report));
+      });
+
+      document.querySelectorAll('.view-jump').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const v = btn.dataset.view;
+          if (v === 'home') {
+            const backSection = state.view === 'industri' ? 'industri-section'
+              : state.view === 'pendidikan' ? 'pendidikan-section' : 'view-home';
+            showHomeAndScroll(backSection);
+          } else if (v === 'industri' || v === 'pendidikan') {
+            openReport(v);
+          }
+        });
+      });
+
       document.querySelectorAll('.jump-chap').forEach((btn) => {
-        btn.addEventListener('click', () => setView(btn.dataset.view, btn.dataset.anchor));
+        btn.addEventListener('click', () => {
+          openReport(btn.dataset.view, btn.dataset.anchor);
+        });
       });
-      document.querySelectorAll('.scroll-btn').forEach((btn) => {
-        btn.addEventListener('click', () => setView('home', btn.dataset.scroll));
-      });
+
       document.getElementById('langBtn').addEventListener('click', () => {
         state.lang = state.lang === 'id' ? 'en' : 'id';
         applyLang();
         showToast(state.lang === 'en' ? 'Switched portfolio labels to English.' : 'Bahasa portofolio kembali ke Indonesia.');
       });
-      document.getElementById('evalForm').addEventListener('submit', (e) => {
-        e.preventDefault();
-        const name = document.getElementById('evalName').value.trim();
-        const proj = document.getElementById('evalProject').value;
-        const note = document.getElementById('evalNote').value.trim();
-        if (!name || !note) return;
-        state.notes.unshift({ name, proj, note, time: new Date().toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' }) });
-        document.getElementById('savedFeedbackBox').classList.remove('hidden');
-        document.getElementById('savedFeedbackList').innerHTML = state.notes.map((n) => `
-          <div class="p-3 rounded-md bg-white border border-neutral-200">
-            <div class="flex justify-between font-semibold text-neutral-950"><span>${esc(n.name)} / ${esc(n.proj)}</span><span class="text-neutral-500">${n.time}</span></div>
-            <p class="text-neutral-700 mt-1">${esc(n.note)}</p>
-          </div>`).join('');
-        e.target.reset();
-        showToast('Catatan evaluasi berhasil disimpan.');
-      });
+
+      const contactForm = document.getElementById('contactForm');
+      if (contactForm) {
+        contactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('contactName').value.trim();
+          const email = document.getElementById('contactEmail').value.trim();
+          const subject = document.getElementById('contactSubject').value.trim();
+          const message = document.getElementById('contactMessage').value.trim();
+          if (!name || !email || !subject || !message) return;
+
+          const bodyLines = [
+            'Halo Tim NURTERRA,',
+            '',
+            message,
+            '',
+            '---',
+            'Nama: ' + name,
+            'Email: ' + email
+          ].join('\n');
+
+          const mailtoUrl = 'mailto:' + CONTACT_EMAIL
+            + '?subject=' + encodeURIComponent('[NURTERRA Contact] ' + subject)
+            + '&body=' + encodeURIComponent(bodyLines);
+
+          const fallbackLink = document.getElementById('contactMailtoFallback');
+          const statusBox = document.getElementById('contactStatus');
+          if (fallbackLink) fallbackLink.href = mailtoUrl;
+          if (statusBox) statusBox.classList.remove('hidden');
+
+          const tempLink = document.createElement('a');
+          tempLink.href = mailtoUrl;
+          tempLink.style.display = 'none';
+          document.body.appendChild(tempLink);
+          tempLink.click();
+          document.body.removeChild(tempLink);
+
+          showToast(state.lang === 'en' ? 'Opening your email app...' : 'Membuka aplikasi email Anda...');
+        });
+      }
+
+      window.addEventListener('hashchange', syncFromHash);
+
+      let ticking = false;
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          window.requestAnimationFrame(() => {
+            updateScrollSpy();
+            ticking = false;
+          });
+          ticking = true;
+        }
+      }, { passive: true });
+
       applyLang();
-      setView('home');
+      syncFromHash();
+      if (window.lucide) lucide.createIcons();
     }
     window.addEventListener('DOMContentLoaded', init);
 
